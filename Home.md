@@ -2,10 +2,10 @@ Welcome to the FloraPalooza 2026 wiki!
 
 ## FloraPalooza 2026: Exploring AI/ML ...
 
-<img src="https://github.com/Imageomics/FloraPalooza-2026/raw/main/FloraPalooza-2026-logo.png" width="50%" align="right" alt-text="FloraPalooza 2026 logo with ..."/>
+<img src="https://github.com/Imageomics/FloraPalooza-2026/raw/main/FloraPalooza-2026-logo.png" width="50%" align="right" alt-text="FloraPalooza 2026 logo with various water-color style plants to the right of words stacked 'FLORA', 'PALOOZA', '2026'"/>
 
 **Dates**: Aug 17-20, 2026<br/>
-**Location**: TBD Columbus, OH 43210
+**Location**: Hyatt House Columbus/OSU near The Ohio State University in Columbus, OH 43210
 
 [**Call for Participation**](https://github.com/Imageomics/FloraPalooza-2026/blob/main/CfP.md)
 
