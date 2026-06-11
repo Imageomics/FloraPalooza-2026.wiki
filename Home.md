@@ -1,6 +1,8 @@
 Welcome to the FloraPalooza 2026 wiki!
 
-## FloraPalooza 2026: Exploring AI/ML ...
+## FloraPalooza 2026
+
+A collaborative, hands-on workshop bringing together biologists, ecologists, Al/ML researchers, data and specimen curators, and software developers to advance imageomics and plant biodiversity science.
 
 <img src="https://github.com/Imageomics/FloraPalooza-2026/raw/main/FloraPalooza-2026-logo.png" width="50%" align="right" alt-text="FloraPalooza 2026 logo with various water-color style plants to the right of words stacked 'FLORA', 'PALOOZA', '2026'"/>
 
