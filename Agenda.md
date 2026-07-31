@@ -5,18 +5,18 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | Time | Activity | Lead |
 |------|----------|------|
 | 8:00am | _Arrival and getting set up_
-| 8:15 | Imageomics introduction, Workshop Guidelines | Diane Boghrat
-| 8:30 | Stage setting presentations | 
-| 9:20 | Icebreaker
-| 10:20 | _Coffee Break_
-| 10:30 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 1
-| 11:15 | Discussion and refinement 
-| 12:00 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 2
-| 12:30pm | _Catered lunch_
-| 1:30 | Bootcamps, work in subgroups
-| 3:00 | _Coffee break_
-| 3:15 | Bootcamps, work in subgroups
-| 6:30 | Welcome Social -- Location TBD
+| 8:30 | Imageomics and Workshop introduction | Tanya Berger-Wolf, Hilmar Lapp
+| 8:45 | Stage setting presentations | 
+| 9:35 | Icebreaker | Diane Boghrat
+| 10:35 | _Coffee Break_
+| 10:45 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 1
+| 11:30 | Discussion and refinement 
+| 12:15 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 2
+| 12:45pm | _Catered lunch_
+| 1:45 | Bootcamps, work in subgroups
+| 3:15 | _Coffee break_
+| 3:30 | Bootcamps, work in subgroups
+| 6:30 | Welcome Social -- Saucy Brew Works Columbus
 
 ## Days 2-3 (Aug 18-19)
 * 9:00am - 5.00pm: Work in subgroups
@@ -25,7 +25,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 
 ## Day 4 (Aug 20)
 * 9:00am - finalize report outs from subgroups
-* 11:30am 
+* 12:00pm 
   - _Catered lunch_
-* 11:45am Report out from subgroups on accomplishments, challenges, follow-up plans
-* 1:30pm Wrap up
+* 12:30pm Report out from subgroups on accomplishments, challenges, follow-up plans
+* 2pm Wrap up
