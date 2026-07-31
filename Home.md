@@ -16,4 +16,4 @@ A collaborative, hands-on workshop bringing together biologists, ecologists, Al/
 * [Agenda](Agenda)
 * [Participants](Participants)
 * [Code of Conduct](https://github.com/Imageomics/FloraPalooza-2026/blob/main/CODE_OF_CONDUCT.md)
-* [Product Licensing and Release Policy](https://github.com/Imageomics/FloraPalooza-2026/wiki/Product-Licensing-and-Release-Policy)
+* [Product Licensing and Release Policy](https://github.com/Imageomics/FloraPalooza-2026/wiki/Product‐Licensing‐and‐Release‐Policy)
