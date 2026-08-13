@@ -6,7 +6,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 |------|----------|------|
 | 8:00am | _Arrival and getting set up_
 | 8:30 | Imageomics and Workshop introduction | Tanya Berger-Wolf, Hilmar Lapp
-| 8:45 | Stage setting presentations | 
+| 8:45 | Stage setting presentations | Jeannine Cavender-Bares, William Weaver, Nohemi Huanca-Nunez
 | 9:35 | Icebreaker | Diane Boghrat
 | 10:35 | _Coffee Break_
 | 10:45 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 1
