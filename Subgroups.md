@@ -75,20 +75,33 @@ etc
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
-## Subgroup 4: \<SUBGROUP TITLE\>
+## Subgroup 4: Leaf Damage Detection
 
-Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
+Detecting damage on leaves, in-situ.
 
-**Goal:** A succinct enumeration of what the group aims to accomplish
+### Subgroup 4a(griculture)
+
+TBA: Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
+
+**Goal:** Detecting herbicide damage to weeds and crops.
 
 **Members:**
 
-- \<GROUP MEMBER1\>
-- \<GROUP MEMBER2\>
-
-etc
+- Lalit Pun Magar
+- Matthew Thompson
+- Net Zhang
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
+### Subgroup 4b(utterflies)
 
+TBA: Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
 
+**Goal:** Detect damage to Milkweed leaves by Monarch butterflies.
+
+**Members:**
+
+- Elizabeth Campolongo
+- Dylan MacArthur-Waltz
+
+**Outcomes**: Document and/or link outcomes or results here when accomplished.
