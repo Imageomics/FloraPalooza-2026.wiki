@@ -37,7 +37,7 @@ We plan to use NEON tree crown data as ground truth for testing structural info 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
 
-## Subgroup 2: \<SUBGROUP TITLE\>
+## Subgroup 2: HypeRGB Plants
 
 Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
 
@@ -45,8 +45,16 @@ Short description of the rationale and objective for your subgroup. You can incl
 
 **Members:**
 
-- \<GROUP MEMBER1\>
-- \<GROUP MEMBER2\>
+- Brian
+- Cornelius
+- Jean
+- Oluwatobi
+- Carly
+- Noehmi
+- Praneeth
+- Will
+- Felipe
+- Aaron
 
 etc
 
@@ -83,17 +91,4 @@ etc
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
 
-## Subgroup 2>: HypeRGB Plants
 
-Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
-
-**Goal:** A succinct enumeration of what the group aims to accomplish
-
-**Members:**
-
-- \<GROUP MEMBER1\>
-- \<GROUP MEMBER2\>
-
-etc
-
-**Outcomes**: Document and/or link outcomes or results here when accomplished.
