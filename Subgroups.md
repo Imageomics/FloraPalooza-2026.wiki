@@ -60,16 +60,19 @@ We plan to integrate **H**yperspectral (point spectra) and **RGB** images from h
 
 **Outcomes**: TBD.
 
-## Subgroup 3: \<SUBGROUP TITLE\>
+## Subgroup 3: \<Plot Diversity\>
 
-Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
+Can Computer vision (bioclip) provide accurate plant species diversity data from RGB quadrat images? How similar is the diversity estimate compared with human observers?
 
-**Goal:** A succinct enumeration of what the group aims to accomplish
+**Goal:** Use bioclip moving window to identify species richness within NEON plot images, bonus to scale abundance. 
 
 **Members:**
 
-- \<GROUP MEMBER1\>
-- \<GROUP MEMBER2\>
+- \Dave Barnett\>
+- \Leanna House\>
+- \Jianyang Gu\>
+- \Braedon Lineman\> 
+- \Others?\> 
 
 etc
 
