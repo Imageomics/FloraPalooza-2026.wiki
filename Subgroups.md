@@ -45,20 +45,18 @@ We plan to integrate **H**yperspectral (point spectra) and **RGB** images from h
 
 **Members:**
 
-- Brian
-- Cornelius
-- Jean
-- Oluwatobi
-- Carly
-- Noehmi
-- Praneeth
-- Will
-- Felipe
-- Aaron
+- Brian Sanderson
+- Cornelius Nichodemus
+- Jean Allen
+- Oluwatobi Oso
+- Carly Vroom
+- Noehmi Huanca-Nunez
+- Praneeth Reddy Mallupalli
+- Will Weaver
+- Felipe Zapata
+- Aaron Lee
 
-etc
-
-**Outcomes**: Document and/or link outcomes or results here when accomplished.
+**Outcomes**: TBD.
 
 ## Subgroup 3: \<SUBGROUP TITLE\>
 
