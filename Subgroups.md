@@ -60,7 +60,7 @@ We plan to integrate **H**yperspectral (point spectra) and **RGB** images from h
 
 **Outcomes**: TBD.
 
-## Subgroup 3: \<Plot Diversity\>
+## Subgroup 3: Plot Diversity
 
 Can Computer vision (bioclip) provide accurate plant species diversity data from RGB quadrat images? How similar is the diversity estimate compared with human observers?
 
@@ -68,11 +68,11 @@ Can Computer vision (bioclip) provide accurate plant species diversity data from
 
 **Members:**
 
-- \Dave Barnett\>
-- \Leanna House\>
-- \Jianyang Gu\>
-- \Braedon Lineman\> 
-- \Others?\> 
+- Dave Barnett
+- Leanna House
+- Jianyang Gu
+- Braedon Lineman
+- Others?
 
 etc
 
