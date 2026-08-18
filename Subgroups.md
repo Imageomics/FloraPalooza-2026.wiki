@@ -72,6 +72,7 @@ Can Computer vision (bioclip) provide accurate plant species diversity data from
 - Leanna House
 - Jianyang Gu
 - Braedon Lineman
+- Eugene P. Law
 - Others?
 
 Github: https://github.com/Imageomics/PlotDiversiVision
@@ -90,8 +91,8 @@ TBA: Short description of the rationale and objective for your subgroup. You can
 
 **Members:**
 
-- Eugene P. Law
 - Lalit Pun Magar
+- Eugene P. Law
 - Matthew Thompson
 - Net Zhang
 
