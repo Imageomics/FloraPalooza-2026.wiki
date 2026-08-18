@@ -34,9 +34,9 @@ We plan to use NEON tree crown data as ground truth for testing structural info 
 - Kim Landsbergen
 - Fangxun Liu
 
-**Outcomes**: Document and/or link outcomes or results here when accomplished.
+**Outcomes**: TBA
 
-**repo:** https://github.com/Imageomics/SAtrEes
+**Repo:** https://github.com/Imageomics/SAtrEes
 
 
 ## Subgroup 2: HypeRGB Specimen Classification
@@ -75,6 +75,7 @@ Can Computer vision (bioclip) provide accurate plant species diversity data from
 - Others?
 
 Github: https://github.com/Imageomics/PlotDiversiVision
+
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
 
 ## Subgroup 4: Leaf Damage Detection
@@ -94,7 +95,9 @@ TBA: Short description of the rationale and objective for your subgroup. You can
 - Matthew Thompson
 - Net Zhang
 
-**Outcomes**: Document and/or link outcomes or results here when accomplished.
+**Outcomes**: TBA
+
+**Repo:** https://github.com/Imageomics/AgDamage
 
 ### Subgroup 4b(utterflies)
 
@@ -108,6 +111,6 @@ TBA: Short description of the rationale and objective for your subgroup. You can
 - Dylan MacArthur-Waltz
 - Net Zhang
 
-**Outcomes**: Document and/or link outcomes or results here when accomplished.
+**Outcomes**: TBA
 
-**repo:** https://github.com/Imageomics/got-milk-monarchs
+**Repo:** https://github.com/Imageomics/got-milk-monarchs
