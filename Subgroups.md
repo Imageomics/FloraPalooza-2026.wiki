@@ -89,6 +89,7 @@ TBA: Short description of the rationale and objective for your subgroup. You can
 
 **Members:**
 
+- Eugene P. Law
 - Lalit Pun Magar
 - Matthew Thompson
 - Net Zhang
@@ -105,5 +106,8 @@ TBA: Short description of the rationale and objective for your subgroup. You can
 
 - Elizabeth Campolongo
 - Dylan MacArthur-Waltz
+- Net Zhang
 
 **Outcomes**: Document and/or link outcomes or results here when accomplished.
+
+**repo:** https://github.com/Imageomics/got-milk-monarchs
