@@ -73,7 +73,7 @@ Can Computer vision (bioclip) provide accurate plant species diversity data from
 - Jianyang Gu
 - Braedon Lineman
 - Eugene P. Law
-- Sooyoung 
+- Sooyoung Jeon
 - Arpita Chowdhury
 
 Github: https://github.com/Imageomics/PlotDiversiVision
