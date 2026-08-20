@@ -58,7 +58,7 @@ We plan to integrate **Hype**rspectral (point spectra) and **RGB** images from h
 - Felipe Zapata
 - Aaron Lee
 
-**Outcomes**: TBD.
+**Outcomes**: We characterized cross-group and developmental variation across species and taxonomic groups in hyperspectral reflectance spectra and RGB images. Using these data, we developed single-mode and multimodal approaches to specimen image classification. We found improvements in performance metrics when moving from single-mode to multimodal contexts. We also tested multiple approaches to classifying specimens to varying taxonomic scales (e.g. order, family). Finally, we extended our analytical approach for species ID classification to fresh spectra and fresh leaf images.
 
 **Repo**: https://github.com/Imageomics/HypeRGB/
 
