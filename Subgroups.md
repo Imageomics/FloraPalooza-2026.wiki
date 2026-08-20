@@ -105,7 +105,7 @@ TBA: Short description of the rationale and objective for your subgroup. You can
 
 ### Subgroup 4b(utterflies)
 
-TBA: Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
+Insects eating plants is a fundamental step in food webs, so it is important to monitor and understand how these interactions may change with environmental changes. Caterpillars are often cryptic and not well-represented in museum collections because they don’t preserve well; can we learn about plant/insect interactions just from looking at the plants? 
 
 **Goal:** Detect damage to Milkweed leaves by Monarch butterflies.
 
