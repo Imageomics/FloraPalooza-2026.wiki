@@ -19,7 +19,7 @@ etc
 
 
 ***
-## Subgroup 1: SAEs for Trees
+## Subgroup 1: ViTrees
 
 We plan to use NEON tree crown data as ground truth for testing structural info extraction in the hopes of extending the technique to less well-documented areas.
 
@@ -34,7 +34,7 @@ We plan to use NEON tree crown data as ground truth for testing structural info 
 - Kim Landsbergen
 - Fangxun Liu
 
-**Outcomes**: TBA
+**Outcomes**: We found that NEON AOP RGB imagery in conjunction with DINOv3-SAT493 is able to accurately classify land-use history in Harvard Forest, specifically in more recent years (<= 40 years). Additionally, our proposed workflow is easily extendable, allowing for additional data or alternative data sources to be easily used to produce similar results at different scales.
 
 **Repo:** https://github.com/Imageomics/SAtrEes
 
