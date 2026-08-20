@@ -41,7 +41,7 @@ We plan to use NEON tree crown data as ground truth for testing structural info 
 
 ## Subgroup 2: HypeRGB Specimen Classification
 
-We plan to integrate **H**yperspectral (point spectra) and **RGB** images from herbarium specimens to build multimodal classification models and assess the classification accuracy of species identifications.
+We plan to integrate **Hype**rspectral (point spectra) and **RGB** images from herbarium specimens to build multimodal classification models and assess the classification accuracy of species identifications.
 
 **Goal:** Multimodal model(s) integrating hyperspectral and RGB image data to classify species ID from herbarium specimens
 
@@ -59,6 +59,8 @@ We plan to integrate **H**yperspectral (point spectra) and **RGB** images from h
 - Aaron Lee
 
 **Outcomes**: TBD.
+
+**Repo**: https://github.com/Imageomics/HypeRGB/
 
 ## Subgroup 3: Plot Diversity
 
