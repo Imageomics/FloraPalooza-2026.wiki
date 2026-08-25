@@ -88,7 +88,7 @@ Detecting damage on leaves, in-situ.
 
 ### Subgroup 4a(griculture)
 
-TBA: Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists.
+Manual damage detection resulting from biotic or abiotic factors in agriculture is time-intensive, subjective, and becomes tedious over large areas. Herbicides are the most widely used means for suppressing weed populations in different agricultural settings. The extent to which herbicides effectively work against weeds is assessed by giving scores (between 0 and 100, where 0 is no effect and 100 is complete kill of weeds) across treated plots by weed science experts. This method is accurate and is the gold standard in weed science but is challenged by intra- and inter-rater variability, alongside associated cost. Therefore, computer-vision-based image analysis could be the solution by automating damage detection and quantification.
 
 **Goal:** Detecting herbicide damage to weeds and crops.
 
