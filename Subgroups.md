@@ -115,6 +115,6 @@ Insects eating plants is a fundamental step in food webs, so it is important to 
 - Dylan MacArthur-Waltz
 - Net Zhang
 
-**Outcomes**: TBA
+**Outcomes**: [Presentation](https://docs.google.com/presentation/d/1baP8iX4cfTwQOn99cfgYlntlKyjzO_aR5Sy6F0k9z_Q/edit?usp=drive_link)
 
 **Repo:** https://github.com/Imageomics/got-milk-monarchs
